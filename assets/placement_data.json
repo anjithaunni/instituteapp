@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Amit Sharma",
+    "companyName": "Google India",
+    "catchPhrase": "Associate Cloud Engineer",
+    "email": "amit.sharma@://inst.com"
+  },
+  {
+    "id": 2,
+    "name": "Priya Nair",
+    "companyName": "Tata Consultancy Services (TCS)",
+    "catchPhrase": "Assistant System Engineer (Digital)",
+    "email": "priya.nair@://inst.com"
+  },
+  {
+    "id": 3,
+    "name": "Rohan Das",
+    "companyName": "Amazon Web Services",
+    "catchPhrase": "Cloud Support Associate",
+    "email": "rohan.das@://inst.com"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Reddy",
+    "companyName": "Infosys",
+    "catchPhrase": "Power Programmer",
+    "email": "sneha.reddy@://inst.com"
+  },
+  {
+    "id": 5,
+    "name": "Vikram Malhotra",
+    "companyName": "Microsoft Mobile Dev",
+    "catchPhrase": "Support Engineer Intern",
+    "email": "v.malhotra@://inst.com"
+  }
+]
